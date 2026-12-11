@@ -1,0 +1,59 @@
+my_list = [10, 8, 6, 4, 2]
+new_list = my_list[:3]      # Se crea la lista new_list y toma valores de
+                            # de la anterior lista my_list : Unicamente desde el indice
+                            # 0 hasta 3 - 1 esto detallada en la rebanada my_list[:3]
+                            # Por ello el resultado será 10, 8 , 6
+print(new_list)
+
+# Rebanada sin final (End)
+my_list = [10, 8, 6, 4, 2]
+new_list = my_list[3:]      # Se crea la lista new_list y toma valores de
+                            # de la anterior lista my_list : Los valores serán desde el indice
+                            # 3 hasta la longitud de la lista (5) por ello el resultado
+                            # será [4,2]
+
+print(new_list)
+
+# Más sobre la instrucción del
+my_list = [10, 8, 6, 4, 2]
+del my_list[1:3]            # Con la instrucción del y rebanada se eleminará
+                            # los indices 1 y 3-1 (2), Dando como resultado
+                            # [8,6]
+
+print(my_list)
+
+# Eliminar todos los elementos a la vez
+my_list = [10, 8, 6, 4, 2]
+del my_list[:]    # elimina la lista
+print(my_list)    # muestra la lista pero sale un error porque la lista ya no existe 
+
+# Los operadores in y not in
+my_list = [0, 3, 12, 8, 2]
+
+print(5 in my_list)       # Verifica si el elemento 5 está almacenada
+print(5 not in my_list)   # Verifica si el elemento  no está en la lista
+print(12 in my_list)      # Verifica si el elemento 12 está almacenada
+
+
+# Programa simple con lista
+my_list = [12, 3, 11, 5, 1, 9, 7, 15, 13]
+supuesto_mayor = my_list[0]     # Se declara la variable supuesto_mayor
+                                # y tendrá como valor el indice 0 de la lista
+                                # en este caso valdrá 12
+
+for i in my_list[1:]:           # Se hace un recorrido desde el indice 1 hasta
+                                # el último
+    if i > supuesto_mayor:      # Si i = 3 es mayor a supuesto_mayor
+        supuesto_mayor = i      # Cuando es verdadero supuesto_mayor valdra i
+                                # Cuando sea falso seguira con el bucle
+
+print(supuesto_mayor)
+# Eliminar números repetidos sin modificar la lista original
+my_list = [1, 2, 4, 4, 1, 4, 2, 6, 2, 9]
+new_list = []
+
+for number in my_list:
+    if number not in new_list:
+        new_list.append(number)
+
+print(new_list)
